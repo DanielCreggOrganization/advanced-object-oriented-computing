@@ -36,7 +36,7 @@ You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up
    - **Repository name:** `aooc-workspace`.
    - Choose **Private**, then click **Create repository**.
 3. In your new repository, click **Code**, then **Codespaces**, then **Create codespace on main**.
-4. Wait a minute or two while it sets up. When it's ready you'll see:
+4. Wait a minute or two while it sets up. If VS Code asks whether you trust the authors of the files, click **Trust**. When it's ready you'll see:
    - a `course` folder with every week's lab instructions (a read-only copy of this repository)
    - a `src` folder, where all your code goes
 5. Open `src/ie/atu/testpackage/Main.java` and run it. You should see:
