@@ -10,7 +10,7 @@ You don't copy this repository. You do your labs in your own **AOOC workspace** 
 
 | Week | Dates | Topic | Lab | Assessment |
 |:---:|---|---|---|---|
-| 1 | 18 Jan - 24 Jan | Introduction | [Set up your workspace](#getting-started) | |
+| 1 | 18 Jan - 24 Jan | Introduction | No lab | |
 | 2 | 25 Jan - 31 Jan | Lambda Expressions | [Lambda Expressions lab](week02-lambda-expressions/) | |
 | 3 | 01 Feb - 07 Feb | Collections | No lab (St. Brigid's Day) | |
 | 4 | 08 Feb - 14 Feb | Collections | [Collections lab](week04-collections/) | |
@@ -28,7 +28,7 @@ Moodle has the definitive dates. If they ever differ from this table, Moodle is 
 
 ## Getting started
 
-You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up once, in Week 1, and use it all semester.
+You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up once, before your first lab, and use it all semester.
 
 1. Open the [aooc-workspace template](https://github.com/DanielCreggOrganization/aooc-workspace).
 2. Click **Use this template**, then **Create a new repository**.
