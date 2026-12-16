@@ -83,8 +83,8 @@ classDiagram
 
 ### DIY: Create Your Own Interface
 1. **Create a new interface** named `StringOperation` with a single abstract method `apply` that takes a single `String` parameter and returns a `String`.
-3. **Create a class** called `UpperCaseConverter` that implements `StringOperation` and overrides the `apply` method to convert the input string to uppercase.
-4. **Test it** by creating an instance of `UpperCaseConverter` in your `main` method and calling the `apply` method with a string of your choice.
+2. **Create a class** called `UpperCaseConverter` that implements `StringOperation` and overrides the `apply` method to convert the input string to uppercase.
+3. **Test it** by creating an instance of `UpperCaseConverter` in your `main` method and calling the `apply` method with a string of your choice.
 
 ## Part 2: Moving to Lambda Expressions
 
@@ -128,7 +128,7 @@ In the above example:
 
 ### DIY: Refactor with Lambdas
 1. Refactor your `StringOperation` interface from Part 1 to use a lambda expression in the `main` method.
-2. Replace the implementation of `ToUpperCase` with a lambda that converts the string to uppercase.
+2. Replace the `UpperCaseConverter` class with a lambda that converts the string to uppercase.
 
 ## Part 3: Benefits of Lambda Expressions
 
@@ -225,10 +225,8 @@ public class Main {
 
 ```mermaid
 flowchart LR
-    A[Input String] --> B[Trim Whitespace]
-    B --> C[Replace Spaces with Hyphens]
-    C --> D[Convert to Lowercase]
-    D --> E[Output Result]
+    A["Input: Lambda"] -->|reverse| B[adbmaL]
+    B -->|andThen toUpperCase| C["Output: ADBMAL"]
 ```
 
 ### Explanation
