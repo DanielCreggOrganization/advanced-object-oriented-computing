@@ -66,10 +66,11 @@ public class ExceptionIntroduction {
 <summary>Expected Output</summary>
 
 ```
-Exception in thread "main" java.lang.NullPointerException
-    at ExceptionIntroduction.main(ExceptionIntroduction.java:4)
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "String.length()" because "text" is null
+    at ExceptionIntroduction.main(ExceptionIntroduction.java:5)
 ```
 
+*Note: In your `ie.atu.exceptions` package the class name starts with `ie.atu.exceptions.` and the line number will be different.*
 </details>
 
 ### DIY Exercise 🔦
@@ -131,7 +132,7 @@ public class CommonExceptions {
 <summary>Expected Output</summary>
 
 ```
-Caught NullPointerException: null
+Caught NullPointerException: Cannot invoke "String.length()" because "text" is null
 ```
 
 *Note: The exact message may vary depending on your implementation.*
@@ -255,7 +256,7 @@ Hello, Alice!
 
 ### DIY Exercise 🔦
 - **Task**: Write a program that uses try-with-resources to create a Scanner that reads an integer from the console and then prints the square of that number.
-- **Hint**: Use a try-with-resources block to ensure the Scanner is closed automatically.
+- **Hint**: Use a try-with-resources block to ensure the Scanner is closed automatically. Read the number with `scanner.nextInt()`, which returns the next whole number typed at the console.
 
 <details>
 <summary>Expected Output</summary>
@@ -280,11 +281,12 @@ Java exceptions are divided into two main categories:
 #### Checked vs Unchecked Exceptions Diagram
 ```mermaid
 graph TD;
-    A[Throwable] --> B[Checked Exception]
-    A --> C[Unchecked Exception]
-    B -->|Compile-Time Check| D[IOException]
-    C -->|Runtime Check| E[NullPointerException]
-    C -->|Runtime Check| F[ArithmeticException]
+    A[Throwable] --> B[Exception]
+    A --> C["Error (unchecked)"]
+    B -->|Checked: Compile-Time Check| D[IOException]
+    B --> E["RuntimeException (unchecked)"]
+    E -->|Runtime Check| F[NullPointerException]
+    E -->|Runtime Check| G[ArithmeticException]
 ```
 
 ### Example
@@ -331,7 +333,7 @@ Caught checked exception: nonexistent.txt (No such file or directory)
 
 ```
 Caught checked exception: nonexistent.txt (No such file or directory)
-Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: 0
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 0 out of bounds for length 0
     at YourClassName.methodName(YourClassName.java:XX)
 ```
 
