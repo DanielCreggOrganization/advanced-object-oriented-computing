@@ -44,8 +44,8 @@ public class Main {
 }
 ```
 
-5. Run this code to make sure everything is working as expected.
-6. Create a ``resources`` folder at the same level as the src folder. It will be used later to store serialized data. 
+3. Run this code to make sure everything is working as expected.
+4. Create a ``resources`` folder at the same level as the src folder. It will be used later to store serialized data. 
 
 <details>
 <summary>Click to reveal expected output</summary>
@@ -439,6 +439,10 @@ graph TD
 
 ### 5.2 Code Example: Product Catalog Version Control
 
+This example takes two runs, because a program can't swap its own class for a new version halfway through. In the first run you save some products using Version 1 of `Product`. Then you change `Product` to Version 2 and run again to load them.
+
+**Run 1: save the products with Version 1**
+
 ```java
 // File: Product.java - Version 1
 package ie.atu.serialization;
@@ -477,7 +481,7 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        // Version 1: Create and serialize products
+        // Run 1: create and serialize products using Version 1 of Product
         List<Product> products = new ArrayList<>();
         products.add(new Product("Laptop", 999.99));
         products.add(new Product("Mouse", 29.99));
@@ -485,12 +489,7 @@ public class Main {
         System.out.println("Original Products (Version 1):");
         products.forEach(System.out::println);
         
-        // Serialize version 1
         serializeProducts(products, "resources/products_v1.ser");
-        
-        // Simulate code update by using Product class version 2
-        System.out.println("\nAttempting to deserialize with Version 2 class...");
-        deserializeProducts("resources/products_v1.ser");
     }
     
     private static void serializeProducts(List<Product> products, String filename) {
@@ -516,8 +515,30 @@ public class Main {
 }
 ```
 
+<details>
+<summary>Click to see expected output of Run 1</summary>
+
+```
+Original Products (Version 1):
+Product{name='Laptop', price=999.99}
+Product{name='Mouse', price=29.99}
+
+Products have been serialized
+```
+</details>
+
+**Run 2: load the products with Version 2**
+
+1. Replace `Product.java` with Version 2 below. It adds a `category` field and changes `serialVersionUID` to `2L`.
+2. In `Main.java`, replace the `main` method with the one below. Keep the two helper methods.
+3. Run `Main` again.
+
 ```java
 // File: Product.java - Version 2 (with new field)
+package ie.atu.serialization;
+
+import java.io.Serializable;
+
 public class Product implements Serializable {
     private static final long serialVersionUID = 2L; // Changed version
     
@@ -543,20 +564,27 @@ public class Product implements Serializable {
 }
 ```
 
+```java
+    public static void main(String[] args) {
+        // Run 2: load the products that Run 1 saved, now using Version 2 of Product
+        System.out.println("Attempting to deserialize with Version 2 class...");
+        deserializeProducts("resources/products_v1.ser");
+    }
+```
+
 <details>
-<summary>Click to see expected output</summary>
+<summary>Click to see expected output of Run 2</summary>
 
 ```
-Original Products (Version 1):
-Product{name='Laptop', price=999.99}
-Product{name='Mouse', price=29.99}
-
-Products have been serialized
-
 Attempting to deserialize with Version 2 class...
-java.io.InvalidClassException: ie.atu.serialization.demo.Product; local class incompatible: 
-stream classdesc serialVersionUID = 1, local class serialVersionUID = 2
+java.io.InvalidClassException: ie.atu.serialization.Product; local class incompatible: stream classdesc serialVersionUID = 1, local class serialVersionUID = 2
+    at java.base/java.io.ObjectStreamClass.initNonProxy(ObjectStreamClass.java:496)
+    ...
+    at ie.atu.serialization.Main.deserializeProducts(Main.java:32)
+    at ie.atu.serialization.Main.main(Main.java:16)
 ```
+
+*Note: `...` stands for about 15 more `at` lines inside Java's own serialization code. The serialVersionUIDs don't match, so Java refuses to load the old data.*
 </details>
 
 ### 5.3 DIY Task 5: Game Save System
@@ -611,12 +639,9 @@ graph TD
 ### 6.2 Code Example: Robust Serialization Implementation
 
 ```java
-// File: SerializationDemo.java
+// File: SecureProduct.java
 package ie.atu.serialization;
 
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
@@ -675,7 +700,15 @@ public class SecureProduct implements Serializable {
 ```
 
 ```java
-// Usage demonstration
+// File: Main.java
+package ie.atu.serialization;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.ObjectInputStream;
+import java.io.ObjectOutputStream;
+
 public class Main {
     public static void main(String[] args) {
         try {
@@ -720,11 +753,17 @@ public class Main {
 <summary>Click to see expected output</summary>
 
 ```
-Original product: SecureProduct{name='Laptop', price=999.99, secretKey='123e4567-e89b-12d3-a456-426614174000'}
+Original product: SecureProduct{name='Laptop', price=999.99, secretKey='5a1b8095-8742-4227-8dda-e9969c8ea65d'}
+Dec 16, 2026 9:52:00 AM ie.atu.serialization.SecureProduct writeObject
+INFO: Serializing product: Laptop
 Product serialized securely
-Deserialized product: SecureProduct{name='Laptop', price=999.99, secretKey='789a0123-b45c-67d8-e90f-123456789000'}
+Dec 16, 2026 9:52:00 AM ie.atu.serialization.SecureProduct readObject
+INFO: Deserializing product
+Deserialized product: SecureProduct{name='Laptop', price=999.99, secretKey='6b77d4ad-b5fc-4c67-b495-9ecd66452f8a'}
 Validation caught invalid input: Name cannot be null or empty
 ```
+
+*Note: The two-line entries are from the `Logger`, and they show your own date and time. Each secret key is a new random UUID, so yours will be different, and the key changes after deserialization because `readObject()` generates a new one.*
 </details>
 
 ### 6.3 DIY Task 6: Secure Banking System - (Try this at home)
