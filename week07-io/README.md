@@ -63,12 +63,11 @@ graph LR
 package ie.atu.iolab;
 
 import java.nio.file.Path;
-import java.nio.file.Paths;
 import java.nio.file.Files;
 
 public class Main {
     public static void main(String[] args) {
-        Path projectRoot = Paths.get(System.getProperty("user.dir"));
+        Path projectRoot = Path.of(System.getProperty("user.dir"));
         Path inputFilePath = projectRoot.resolve("resources").resolve("input.txt");
 
         if (Files.exists(inputFilePath)) {
@@ -131,12 +130,11 @@ package ie.atu.iolab;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 
 public class Main {
     public static void main(String[] args) {
         // Define the path to the file we want to read
-        Path filePath = Paths.get("resources", "input.txt");
+        Path filePath = Path.of("resources", "input.txt");
         int byteFromFile;  // Variable to hold the current byte being read
         int charCount = 0; // Track the amount of characters read
 
@@ -214,12 +212,11 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 
 public class Main {
     public static void main(String[] args) {
-        Path inputPath = Paths.get("resources", "input.txt");
-        Path outputPath = Paths.get("resources", "output.txt");
+        Path inputPath = Path.of("resources", "input.txt");
+        Path outputPath = Path.of("resources", "output.txt");
         int data;
         
         try (FileInputStream fis = new FileInputStream(inputPath.toFile());
@@ -227,10 +224,10 @@ public class Main {
             while ((data = fis.read()) != -1) {
                 fos.write(Character.toUpperCase((char)data));
             }
+            System.out.println("File copied successfully.");
         } catch (IOException e) {
             System.err.println("Error copying file: " + e.getMessage());
         }
-        System.out.println("File copied successfully.");
     }
 }
 ```
@@ -279,12 +276,11 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 
 public class Main {
     public static void main(String[] args) {
-        Path inputPath = Paths.get("resources", "input.txt");
-        Path outputPath = Paths.get("resources", "output.txt");
+        Path inputPath = Path.of("resources", "input.txt");
+        Path outputPath = Path.of("resources", "output.txt");
         int character;
 
         try (FileReader reader = new FileReader(inputPath.toFile());
@@ -323,7 +319,7 @@ File copied successfully.
 
 ### Concept Introduction
 
-`BufferedReader` and `BufferedWriter` improve performance by reading/writing chunks of data to an internal buffer, reducing system calls.
+`BufferedReader` and `BufferedWriter` keep an internal buffer and add handy methods for text: `readLine()` reads a whole line at a time, and `newLine()` writes a line break. Buffering matters most for byte streams such as `FileInputStream`, where every `read()` call goes to the operating system. A `FileReader` already reads 8,192 bytes at a time behind the scenes, so for text files the main gain from wrapping it in a `BufferedReader` is `readLine()`.
 
 ```mermaid
 graph TD
@@ -346,12 +342,11 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Path;
-import java.nio.file.Paths;
 
 public class Main {
     public static void main(String[] args) {
-        Path inputPath = Paths.get("resources", "input.txt");
-        Path outputPath = Paths.get("resources", "output.txt");
+        Path inputPath = Path.of("resources", "input.txt");
+        Path outputPath = Path.of("resources", "output.txt");
 
         try (BufferedReader reader = new BufferedReader(new FileReader(inputPath.toFile()));
              BufferedWriter writer = new BufferedWriter(new FileWriter(outputPath.toFile()))) {
