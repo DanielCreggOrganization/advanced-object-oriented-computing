@@ -1207,7 +1207,7 @@ Both ways give the same list. The last two results can only be worked out in Jav
 In a class `Diy9`, download all the movies once, then use streams to find:
 
 1. The average rating of the films from the 1990s
-2. The director with the most films in the list, and how many. **Hint**: `Collectors.groupingBy(Movie::director, Collectors.counting())` gives you a `Map` from each director to their number of films.
+2. The director with the most films in the list, and how many. **Hint**: `Collectors.groupingBy(Movie::director, Collectors.counting())` gives you a `Map` from each director to their number of films. To find the biggest count, stream the map's `entrySet()` and use `.max(Map.Entry.comparingByValue())`: the entry it gives back has `getKey()` (the director) and `getValue()` (the count).
 3. Every genre, once each, sorted and joined with commas
 4. The oldest film
 
