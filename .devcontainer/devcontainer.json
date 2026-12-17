@@ -8,11 +8,11 @@
   "postStartCommand": "bash .devcontainer/update-labs.sh",
   "customizations": {
     "vscode": {
+      // No Mermaid extension: VS Code's own Markdown preview draws the labs' diagrams (built in since 1.121).
       "extensions": [
         "redhat.java",                   // Language Support for Java(TM) by Red Hat
         "vscjava.vscode-java-debug",     // Debugger for Java
-        "vscjava.vscode-java-dependency",// Project Manager for Java
-        "bierner.markdown-mermaid"       // Renders the mermaid diagrams in the lab instructions
+        "vscjava.vscode-java-dependency" // Project Manager for Java
       ]
     }
   }
