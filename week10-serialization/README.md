@@ -1,6 +1,6 @@
 # Java Serialization Lab
 
-> **Week 10 lab.** Do this lab in your AOOC workspace codespace ([how to set it up](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.serialization`.
+> **Week 10 lab.** Do this lab in your AOOC codespace ([how to open it](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.serialization`.
 
 ## Table of Contents
 

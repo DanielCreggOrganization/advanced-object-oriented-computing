@@ -2,7 +2,7 @@
 
 This repository holds every lab for the module, one folder per week. Everything is here from day one, so you can read ahead or catch up at any time. Lecture slides, videos and announcements are on the module's Moodle page.
 
-You don't copy this repository. You do your labs in your own **AOOC workspace** (see [Getting started](#getting-started)), and a read-only copy of this repository appears inside it, in a folder called `course`.
+You don't copy this repository. You do every lab in a codespace opened on it (see [Getting started](#getting-started)).
 
 ## Weeks
 
@@ -23,18 +23,15 @@ You don't copy this repository. You do your labs in your own **AOOC workspace** 
 
 ## Getting started
 
-You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up once, before your first lab, and use it all semester.
+You do every lab in your **AOOC codespace**: VS Code with Java ready, running in your browser, opened on this repository. There's nothing to install and nothing to copy. You need a GitHub account.
 
-1. Open the [aooc-workspace template](https://github.com/DanielCreggOrganization/aooc-workspace).
-2. Click **Use this template**, then **Create a new repository**.
-   - **Owner:** your own GitHub account.
-   - **Repository name:** `aooc-workspace`.
-   - Choose **Private**, then click **Create repository**.
-3. In your new repository, click **Code**, then **Codespaces**, then **Create codespace on main**.
-4. Wait a minute or two while it sets up. If VS Code asks whether you trust the authors of the files, click **Trust**. When it's ready you'll see:
-   - a `course` folder with every week's lab instructions (a read-only copy of this repository)
-   - a `src` folder, where all your code goes
-5. Open `src/ie/atu/testpackage/Main.java` and run it. You should see:
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/DanielCreggOrganization/advanced-object-oriented-computing?quickstart=1)
+
+1. Click **Open in GitHub Codespaces** above.
+   - The first time, click **Create new codespace**.
+   - After that, the same button offers to **Resume** the codespace you already have. Always resume it: don't create a new one.
+2. The first time, wait a minute or two while it sets up. If VS Code asks whether you trust the authors of the files, click **Trust**.
+3. Open `src/ie/atu/testpackage/Main.java` and run it. You should see:
 
    ```
    Hello, AOOC!
@@ -46,17 +43,18 @@ You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up
 
 ## Each week
 
-1. Go to [github.com/codespaces](https://github.com/codespaces) and open your existing `aooc-workspace` codespace. Don't create a new one.
-2. In the `course` folder, open that week's `README.md`. Right-click it and choose **Open Preview** to read it formatted.
+1. Open your codespace with the same button, and resume it.
+2. Open that week's folder, such as `week02-lambda-expressions`, and its `README.md`. Right-click it and choose **Open Preview** to read it formatted.
 3. Each lab names a package to create, such as `ie.atu.lambda` or `ie.atu.restapi`. Create it in `src` and put that lab's code there.
-4. When you finish, save your work to GitHub: open **Source Control**, type a message, click **Commit**, then **Sync Changes**.
 
-The `course` folder is refreshed every time your codespace starts, so you always see the latest version of each lab. To pick up a change straight away, run this in the terminal:
+The lab instructions bring themselves up to date every time your codespace starts, so you always see the latest version. Your own code is never changed. To pick up a change straight away, run this in the terminal:
 
 ```bash
-bash .devcontainer/get-course.sh
+bash .devcontainer/update-labs.sh
 ```
 
-## Keep your work safe
+## Your work
 
-GitHub deletes a codespace that hasn't been used for 30 days. Your code is safe as long as you've committed **and pushed** it (step 4 above). If your codespace is ever deleted, open your `aooc-workspace` repository, create a new codespace, and carry on where you left off.
+- Your work stays in your codespace. You don't need to commit or push anything, and you can't push to this repository. If VS Code offers to create a fork, you don't need one.
+- A codespace stops by itself after 30 minutes without use, so it doesn't use up your free monthly hours.
+- GitHub deletes a codespace that hasn't been opened for 30 days, along with the work in it. Open it at least once a month, and copy anything you want to keep for longer: right-click a file or folder and choose **Download**.

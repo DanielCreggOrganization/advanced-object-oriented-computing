@@ -1,6 +1,6 @@
 # Lab: Introduction to Lambda Expressions in Java
 
-> **Week 2 lab.** Do this lab in your AOOC workspace codespace ([how to set it up](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.lambda`.
+> **Week 2 lab.** Do this lab in your AOOC codespace ([how to open it](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.lambda`.
 
 ## Agenda
 - [Objective](#objective)

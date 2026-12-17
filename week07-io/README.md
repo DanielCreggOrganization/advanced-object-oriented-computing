@@ -1,6 +1,6 @@
 # Java I/O Lab
 
-> **Week 7 lab.** Do this lab in your AOOC workspace codespace ([how to set it up](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.iolab`.
+> **Week 7 lab.** Do this lab in your AOOC codespace ([how to open it](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.iolab`.
 
 This lab introduces you to Java Input/Output (I/O) operations, covering file handling, reading, writing, and using streams.
 

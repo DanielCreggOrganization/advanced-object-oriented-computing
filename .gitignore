@@ -1,0 +1,7 @@
+# The codespace downloads Gson into lib/ when it is created
+lib/*.jar
+
+# Compiled classes
+bin/
+out/
+*.class
