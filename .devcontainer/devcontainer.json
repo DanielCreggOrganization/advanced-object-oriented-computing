@@ -12,7 +12,9 @@
       "extensions": [
         "redhat.java",                   // Language Support for Java(TM) by Red Hat
         "vscjava.vscode-java-debug",     // Debugger for Java
-        "vscjava.vscode-java-dependency" // Project Manager for Java
+        "vscjava.vscode-java-dependency",// Project Manager for Java
+        "GitHub.copilot-chat"            // Copilot Chat (now part of VS Code; listed so it's there either way).
+                                         // Its suggestions as you type are off: see .vscode/settings.json.
       ]
     }
   }

@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Update labs",
+            "detail": "Bring in the latest lab instructions. Your own code is never changed.",
+            "type": "shell",
+            "command": "bash .devcontainer/update-labs.sh",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        }
+    ]
+}

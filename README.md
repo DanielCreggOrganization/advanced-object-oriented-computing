@@ -48,14 +48,12 @@ To open your codespace, click any **Lab** link on the module's Moodle page, or t
 ## Each week
 
 1. Open your codespace from any Lab link on Moodle (or the button above), and resume it.
-2. Open that week's folder, such as `week02-lambda-expressions`, and its `README.md`. Right-click it and choose **Open Preview** to read it formatted.
+2. Open that week's folder, such as `week02-lambda-expressions`, and its `README.md`. It opens formatted, diagrams included.
 3. Each lab names a package to create, such as `ie.atu.lambda` or `ie.atu.restapi`. Create it in `src` and put that lab's code there.
 
-The lab instructions bring themselves up to date every time your codespace starts, so you always see the latest version. Your own code is never changed. To pick up a change straight away, run this in the terminal:
+The lab instructions bring themselves up to date every time your codespace starts, so you always see the latest version. Your own code is never changed. To pick up a change straight away, open the **Terminal** menu (under **☰** in the browser), choose **Run Task**, then **Update labs**.
 
-```bash
-bash .devcontainer/update-labs.sh
-```
+GitHub Copilot Chat is there if you want to ask it something. Its suggestions as you type are switched off, so the code you write is your own.
 
 ## Your work
 

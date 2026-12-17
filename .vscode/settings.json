@@ -1,12 +1,20 @@
 {
     "workbench.startupEditor": "readme",
+    // Markdown opens formatted, so a lab's README reads as instructions, diagrams included.
+    // "Reopen Editor With..." still gives the text view.
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor"
+    },
     "editor.minimap.enabled": false,
     "editor.inlayHints.enabled": "off",
     "files.exclude": {
         "**/.devcontainer": true,
         "**/.vscode": true,
         "**/.gitignore": true,
-        "**/.github": true
+        "**/.gitattributes": true,
+        "**/.github": true,
+        "**/*.class": true,
+        "bin": true
     },
     "java.server.launchMode": "Standard",
     "java.dependency.packagePresentation": "flat",
@@ -20,6 +28,12 @@
     "java.debug.settings.onBuildFailureProceed": true,
     "redhat.telemetry.enabled": false,
     "git.autofetch": true,
+    // Copilot Chat is there for questions, but it doesn't write code as you type:
+    // no inline suggestions, no next edit suggestions.
+    "github.copilot.enable": {
+        "*": false
+    },
+    "github.copilot.nextEditSuggestions.enabled": false,
     "workbench.tree.indent": 30,
     "workbench.tree.renderIndentGuides": "always",
     "workbench.colorCustomizations": {
