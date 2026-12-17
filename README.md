@@ -18,18 +18,22 @@ You don't copy this repository. You do every lab in a codespace opened on it (se
 | 8 | Stream API | [Stream API lab](week08-streams/) |
 | 9 | Revision | |
 | 10 | Serialization | [Serialization lab](week10-serialization/) |
-| 11 | REST APIs and JSON | [REST APIs lab](week11-rest-apis/) ([slides](week11-rest-apis/L11_REST_APIs.pdf)) |
+| 11 | REST APIs and JSON | [REST APIs lab](week11-rest-apis/) |
 | 12 | Revision | |
 
 ## Getting started
 
 You do every lab in your **AOOC codespace**: VS Code with Java ready, running in your browser, opened on this repository. There's nothing to install and nothing to copy. You need a GitHub account.
 
+**Reading this inside your codespace?** Then it's already set up: go to step 3.
+
+To open your codespace, click any **Lab** link on the module's Moodle page, or this button. They all open the same codespace.
+
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/DanielCreggOrganization/advanced-object-oriented-computing?quickstart=1)
 
-1. Click **Open in GitHub Codespaces** above.
+1. On the GitHub page that opens:
    - The first time, click **Create new codespace**.
-   - After that, the same button offers to **Resume** the codespace you already have. Always resume it: don't create a new one.
+   - After that, the same page offers to **Resume** the codespace you already have. Always resume it: don't create a new one.
 2. The first time, wait a minute or two while it sets up. If VS Code asks whether you trust the authors of the files, click **Trust**.
 3. Open `src/ie/atu/testpackage/Main.java` and run it. You should see:
 
@@ -43,7 +47,7 @@ You do every lab in your **AOOC codespace**: VS Code with Java ready, running in
 
 ## Each week
 
-1. Open your codespace with the same button, and resume it.
+1. Open your codespace from any Lab link on Moodle (or the button above), and resume it.
 2. Open that week's folder, such as `week02-lambda-expressions`, and its `README.md`. Right-click it and choose **Open Preview** to read it formatted.
 3. Each lab names a package to create, such as `ie.atu.lambda` or `ie.atu.restapi`. Create it in `src` and put that lab's code there.
 
