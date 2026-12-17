@@ -1,6 +1,6 @@
 # Java Exception Handling Lab
 
-> **Week 6 lab.** Do this lab in your AOOC workspace codespace ([how to set it up](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.exceptions`.
+> **Week 6 lab.** Do this lab in your AOOC codespace ([how to open it](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.exceptions`.
 
 Java exceptions are events that occur during the execution of a program, they signal that an error or unexpected condition has occurred. Exceptions allow your program to handle these events gracefully rather than crashing. This lab is divided into several standalone sections, each containing 
 

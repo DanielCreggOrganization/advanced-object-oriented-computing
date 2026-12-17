@@ -1,0 +1,19 @@
+{
+  "name": "AOOC",
+  "image": "mcr.microsoft.com/devcontainers/java:latest",
+  // When the codespace is created: download the Gson library into lib/.
+  // VS Code adds every .jar in lib/ to the classpath (see .vscode/settings.json).
+  "onCreateCommand": "mkdir -p lib && curl -fsSL -o lib/gson-2.13.2.jar https://repo1.maven.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar",
+  // Every time the codespace starts: bring in the latest lab instructions, keeping the student's own code.
+  "postStartCommand": "bash .devcontainer/update-labs.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "redhat.java",                   // Language Support for Java(TM) by Red Hat
+        "vscjava.vscode-java-debug",     // Debugger for Java
+        "vscjava.vscode-java-dependency",// Project Manager for Java
+        "bierner.markdown-mermaid"       // Renders the mermaid diagrams in the lab instructions
+      ]
+    }
+  }
+}

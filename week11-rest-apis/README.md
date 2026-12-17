@@ -1,6 +1,6 @@
 # Consuming REST APIs in Java Lab
 
-> **Week 11 lab.** Do this lab in your AOOC workspace codespace ([how to set it up](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.restapi`.
+> **Week 11 lab.** Do this lab in your AOOC codespace ([how to open it](../README.md#getting-started)). Put your code in `src`, in the package `ie.atu.restapi`.
 
 In this lab you'll write Java programs that talk to a real web API over the internet. You'll send HTTP requests with `HttpClient`, turn the JSON that comes back into Java objects with Gson, send your own data to the server, and handle the things that can go wrong.
 
@@ -29,7 +29,7 @@ Open that link in your browser. The page lists every endpoint and has a **Try it
 
 ## Lab Setup
 
-This lab runs in your AOOC workspace codespace, like your other labs. Your workspace already has **Gson**, the JSON library you'll use from Section 4, in its `lib` folder. VS Code puts every `.jar` in `lib` on the classpath, so `import com.google.gson.Gson;` works straight away.
+This lab runs in your AOOC codespace, like your other labs. Your codespace already has **Gson**, the JSON library you'll use from Section 4, in its `lib` folder. VS Code puts every `.jar` in `lib` on the classpath, so `import com.google.gson.Gson;` works straight away.
 
 ### DIY Task: Check Your Setup
 
