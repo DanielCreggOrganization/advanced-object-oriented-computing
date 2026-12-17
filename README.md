@@ -8,7 +8,7 @@ You don't copy this repository. You do your labs in your own **AOOC workspace** 
 
 | Week | Topic | Lab |
 |:---:|---|---|
-| 1 | Introduction | [Set up your workspace](#getting-started) |
+| 1 | Introduction | No lab |
 | 2 | Lambda Expressions | [Lambda Expressions lab](week02-lambda-expressions/) |
 | 3 | Collections | No lab |
 | 4 | Collections | [Collections lab](week04-collections/) |
@@ -23,7 +23,7 @@ You don't copy this repository. You do your labs in your own **AOOC workspace** 
 
 ## Getting started
 
-You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up once, in Week 1, and use it all semester.
+You do every lab in one GitHub Codespace, your **AOOC workspace**. You set it up once, before your first lab, and use it all semester.
 
 1. Open the [aooc-workspace template](https://github.com/DanielCreggOrganization/aooc-workspace).
 2. Click **Use this template**, then **Create a new repository**.
