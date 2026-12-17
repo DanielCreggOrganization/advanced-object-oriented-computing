@@ -16,7 +16,11 @@
         "**/*.class": true,
         "bin": true,
         // Gson's jar lives in lib/. Hiding it here doesn't affect Java: it still reads every jar in lib/ (see below).
-        "lib": true
+        "lib": true,
+        // The course's web pages: the lecture slide text and the site's settings. Not needed for the labs.
+        "lectures": true,
+        "_config.yml": true,
+        "5d3f0e9c8a2b4c71b6e4f19a0c7d2e83.txt": true
     },
     "java.server.launchMode": "Standard",
     "java.dependency.packagePresentation": "flat",

@@ -1,0 +1,14 @@
+# GitHub Pages site for this repository: the labs (each folder's README) and the lecture slide text in lectures/.
+# The lecture pages are generated from the lecture decks, so don't edit them here.
+title: Advanced Object Oriented Computing
+description: Java labs and lecture slide text
+theme: jekyll-theme-primer
+url: https://danielcreggorganization.github.io
+baseurl: /advanced-object-oriented-computing
+plugins:
+  - jekyll-sitemap
+exclude:
+  - src
+  - lib
+  - bin
+  - out
