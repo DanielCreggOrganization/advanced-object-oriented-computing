@@ -1,30 +1,25 @@
 # Advanced Object Oriented Computing
 
-Module 8977, Atlantic Technological University, January to April 2027.
-
-This repository holds every lab for the module, one folder per week. Everything is here from day one, so you can read ahead or catch up at any time. Lecture slides, videos and announcements are on [Moodle](https://vlegalwaymayo.atu.ie/course/view.php?id=17180).
+This repository holds every lab for the module, one folder per week. Everything is here from day one, so you can read ahead or catch up at any time. Lecture slides, videos and announcements are on the module's Moodle page.
 
 You don't copy this repository. You do your labs in your own **AOOC workspace** (see [Getting started](#getting-started)), and a read-only copy of this repository appears inside it, in a folder called `course`.
 
-## Schedule
+## Weeks
 
-| Week | Dates | Topic | Lab | Assessment |
-|:---:|---|---|---|---|
-| 1 | 18 Jan - 24 Jan | Introduction | No lab | |
-| 2 | 25 Jan - 31 Jan | Lambda Expressions | [Lambda Expressions lab](week02-lambda-expressions/) | |
-| 3 | 01 Feb - 07 Feb | Collections | No lab (St. Brigid's Day) | |
-| 4 | 08 Feb - 14 Feb | Collections | [Collections lab](week04-collections/) | |
-| 5 | 15 Feb - 21 Feb | MCQ1 study guide | | MCQ1 (33.3%), in the lab slot |
-| 6 | 22 Feb - 28 Feb | Exceptions | [Exceptions lab](week06-exceptions/) | |
-| 7 | 01 Mar - 07 Mar | I/O | [I/O lab](week07-io/) | |
-| 8 | 08 Mar - 14 Mar | Stream API | [Stream API lab](week08-streams/) | |
-| 9 | 15 Mar - 21 Mar | MCQ2 study guide | | MCQ2 (33.3%), in the lab slot |
-| | 22 Mar - 04 Apr | Easter break | | |
-| 10 | 05 Apr - 11 Apr | Serialization | [Serialization lab](week10-serialization/) | |
-| 11 | 12 Apr - 18 Apr | REST APIs and JSON | [REST APIs lab](week11-rest-apis/) ([slides](week11-rest-apis/L11_REST_APIs.pdf)) | |
-| 12 | 19 Apr - 25 Apr | MCQ3 study guide | | MCQ3 (33.3%), in the lab slot |
-
-Moodle has the definitive dates. If they ever differ from this table, Moodle is right.
+| Week | Topic | Lab |
+|:---:|---|---|
+| 1 | Introduction | No lab |
+| 2 | Lambda Expressions | [Lambda Expressions lab](week02-lambda-expressions/) |
+| 3 | Collections | No lab |
+| 4 | Collections | [Collections lab](week04-collections/) |
+| 5 | Revision | |
+| 6 | Exceptions | [Exceptions lab](week06-exceptions/) |
+| 7 | I/O | [I/O lab](week07-io/) |
+| 8 | Stream API | [Stream API lab](week08-streams/) |
+| 9 | Revision | |
+| 10 | Serialization | [Serialization lab](week10-serialization/) |
+| 11 | REST APIs and JSON | [REST APIs lab](week11-rest-apis/) ([slides](week11-rest-apis/L11_REST_APIs.pdf)) |
+| 12 | Revision | |
 
 ## Getting started
 
