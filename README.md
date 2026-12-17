@@ -1,25 +1,18 @@
 # Advanced Object Oriented Computing
 
-This repository holds every lab for the module, one folder per week. Everything is here from day one, so you can read ahead or catch up at any time. Lecture slides, videos and announcements are on the module's Moodle page.
+This repository holds every lab for the module, one folder per lab. Everything is here from day one, so you can read ahead or catch up at any time. Lecture slides, videos and announcements are on the module's Moodle page.
 
 You don't copy this repository. You do every lab in a codespace opened on it (see [Getting started](#getting-started)).
 
-## Weeks
+## Labs
 
-| Week | Topic | Lab |
-|:---:|---|---|
-| 1 | Introduction | No lab |
-| 2 | Lambda Expressions | [Lambda Expressions lab](week02-lambda-expressions/) |
-| 3 | Collections | No lab |
-| 4 | Collections | [Collections lab](week04-collections/) |
-| 5 | Revision | |
-| 6 | Exceptions | [Exceptions lab](week06-exceptions/) |
-| 7 | I/O | [I/O lab](week07-io/) |
-| 8 | Stream API | [Stream API lab](week08-streams/) |
-| 9 | Revision | |
-| 10 | Serialization | [Serialization lab](week10-serialization/) |
-| 11 | REST APIs and JSON | [REST APIs lab](week11-rest-apis/) |
-| 12 | Revision | |
+- [Lambda Expressions](week02-lambda-expressions/)
+- [Collections](week04-collections/)
+- [Exceptions](week06-exceptions/)
+- [I/O](week07-io/)
+- [Stream API](week08-streams/)
+- [Serialization](week10-serialization/)
+- [REST APIs and JSON](week11-rest-apis/)
 
 ## Getting started
 
@@ -48,7 +41,7 @@ To open your codespace, click any **Lab** link on the module's Moodle page, or t
 ## Each week
 
 1. Open your codespace from any Lab link on Moodle (or the button above), and resume it.
-2. Open that week's folder, such as `week02-lambda-expressions`, and its `README.md`. It opens formatted, diagrams included.
+2. Open the lab's folder, such as `week02-lambda-expressions`, and its `README.md`. It opens formatted, diagrams included.
 3. Each lab names a package to create, such as `ie.atu.lambda` or `ie.atu.restapi`. Create it in `src` and put that lab's code there.
 
 The lab instructions bring themselves up to date every time your codespace starts, so you always see the latest version. Your own code is never changed. To pick up a change straight away, open the **Terminal** menu (under **☰** in the browser), choose **Run Task**, then **Update labs**.
