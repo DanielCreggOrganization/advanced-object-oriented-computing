@@ -29,7 +29,7 @@ Open that link in your browser. The page lists every endpoint and has a **Try it
 
 ## Lab Setup
 
-This lab runs in your AOOC codespace, like your other labs. Your codespace already has **Gson**, the JSON library you'll use from Section 4, in its `lib` folder. VS Code puts every `.jar` in `lib` on the classpath, so `import com.google.gson.Gson;` works straight away.
+This lab runs in your AOOC codespace, like your other labs. Your codespace already has **Gson**, the JSON library you'll use from Section 4, in a `lib` folder that the Explorer keeps hidden. VS Code puts every `.jar` in `lib` on the classpath, so `import com.google.gson.Gson;` works straight away.
 
 ### DIY Task: Check Your Setup
 
@@ -48,7 +48,7 @@ Gson is ready: {"ready":true}
 
 Your Java version may be different. Anything from 17 up is fine.
 
-> **No `gson-2.13.2.jar` in the `lib` folder?** Run this command in the terminal, then reload the window (**Ctrl+Shift+P**, then **Developer: Reload Window**):
+> **No `Gson is ready` line, or `Gson` underlined in red?** Then the codespace didn't download Gson. Run this command in the terminal, then reload the window (**Ctrl+Shift+P**, then **Developer: Reload Window**):
 >
 > ```bash
 > mkdir -p lib && curl -fsSL -o lib/gson-2.13.2.jar https://repo1.maven.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar

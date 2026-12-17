@@ -14,7 +14,9 @@
         "**/.gitattributes": true,
         "**/.github": true,
         "**/*.class": true,
-        "bin": true
+        "bin": true,
+        // Gson's jar lives in lib/. Hiding it here doesn't affect Java: it still reads every jar in lib/ (see below).
+        "lib": true
     },
     "java.server.launchMode": "Standard",
     "java.dependency.packagePresentation": "flat",
